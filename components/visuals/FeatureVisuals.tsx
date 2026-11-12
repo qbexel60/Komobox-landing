@@ -179,8 +179,8 @@ const FIELDS = [
 export function OrderVisual() {
   const { ref, step, on } = useLoop([1300, 1300, 1800, 3400]);
   return (
-    <Well innerRef={ref} on={on} className="sm:h-[248px]">
-      <div className="grid items-center gap-3 sm:grid-cols-[1fr_auto_1.15fr]">
+    <Well innerRef={ref} on={on} className="sm:flex sm:h-[248px] sm:items-center">
+      <div className="grid w-full items-center gap-3 sm:grid-cols-[1fr_auto_1.15fr]">
         <div className="flex flex-col gap-1.5">
           <p className="self-start rounded-[12px] rounded-bl-[4px] bg-white px-3 py-1.5 text-[11px] text-ink shadow-[var(--shadow-soft)]">
             Ok confirm. Friday er moddhe dien.
@@ -256,8 +256,8 @@ const LABELS = [
 export function ToolsVisual() {
   const { ref, step, on } = useLoop([1600, 1600, 1600]);
   return (
-    <Well innerRef={ref} on={on} className="sm:h-[248px]">
-      <div className="grid gap-3 sm:grid-cols-[1.2fr_1fr]">
+    <Well innerRef={ref} on={on} className="sm:flex sm:h-[248px] sm:items-center">
+      <div className="grid w-full gap-3 sm:grid-cols-[1.2fr_1fr]">
         <div className="mini p-2.5">
           <p className="px-1 text-[10px] font-bold uppercase tracking-wide text-muted">Saved replies</p>
           <ul className="mt-1.5 space-y-0.5">

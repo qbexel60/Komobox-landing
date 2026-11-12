@@ -57,16 +57,16 @@ export default function HeroStage() {
         </div>
 
         {/* Cards sit beside the window on wide screens, so the list and the chat stay readable. */}
-        <Pop on={step >= 1} className="absolute left-[-5%] top-[96px] z-30 hidden xl:block min-[1400px]:left-[-7%]" delay={0} wait={0.5}>
+        <Pop on={step >= 1} className="absolute left-[-5%] top-[96px] z-30 hidden xl:block min-[1400px]:left-[-8%]" delay={0} wait={0.5}>
           <CommentCard />
         </Pop>
-        <Pop on={step >= 2} className="absolute right-[-5%] top-[30px] z-30 hidden xl:block min-[1400px]:right-[-7%]" delay={1.4}>
+        <Pop on={step >= 2} className="absolute right-[-5%] top-[30px] z-30 hidden xl:block min-[1400px]:right-[-8%]" delay={1.4}>
           <AssignCard />
         </Pop>
-        <Pop on={step >= 4} className="absolute bottom-[64px] left-[-6px] z-30 lg:left-[-2%] xl:left-[-5%] min-[1400px]:left-[-7%]" delay={2.4} wait={0.2}>
+        <Pop on={step >= 4} className="absolute bottom-[64px] left-[-6px] z-30 lg:left-[-2%] xl:left-[-5%] min-[1400px]:left-[-8%]" delay={2.4} wait={0.2}>
           <HistoryCard />
         </Pop>
-        <Pop on={step >= 6} className="absolute bottom-[16px] right-[-6px] z-30 lg:right-[-2%] xl:right-[-5%] min-[1400px]:right-[-7%]" delay={0.8} wait={0.5}>
+        <Pop on={step >= 6} className="absolute bottom-[16px] right-[-6px] z-30 lg:right-[-2%] xl:right-[-5%] min-[1400px]:right-[-8%]" delay={0.8} wait={0.5}>
           <OrderCard />
         </Pop>
       </div>
@@ -266,7 +266,7 @@ function ChatPanel({ step, className = '', compact = false }: { step: number; cl
           <p className="truncate text-[12.5px] font-bold text-ink">Tania Akter</p>
           <p className="mt-0.5 flex items-center gap-1.5">
             <ChannelTag channel="messenger" />
-            <span className="inline-flex items-center gap-1 rounded-full bg-[#fdf1d8] px-1.5 py-[1px] text-[9.5px] font-semibold text-gold-ink">
+            <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-[#fdf1d8] px-1.5 py-[1px] text-[9.5px] font-semibold text-gold-ink">
               <Tag className="h-2.5 w-2.5" /> New customer
             </span>
           </p>
@@ -511,11 +511,11 @@ function OrderCard({ compact = false }: { compact?: boolean }) {
           <p className="text-[10.5px] text-muted">Order 1042 · Kurti L ×1</p>
         </div>
       </div>
-      <div className="mt-2.5 flex items-center justify-between rounded-lg bg-canvas px-2.5 py-1.5 text-[10.5px]">
-        <span className="flex items-center gap-1 font-semibold text-brand">
-          <Sparkles className="h-3 w-3" /> From your ✅ reply
+      <div className="mt-2.5 flex items-center justify-between gap-2 rounded-lg bg-canvas px-2.5 py-1.5 text-[10.5px]">
+        <span className="flex items-center gap-1 whitespace-nowrap font-semibold text-brand">
+          <Sparkles className="h-3 w-3" /> {compact ? 'Made by AI' : 'From your ✅ reply'}
         </span>
-        <span className="font-bold text-ink">
+        <span className="whitespace-nowrap font-bold text-ink">
           COD <span lang="bn">৳</span>1,220
         </span>
       </div>
