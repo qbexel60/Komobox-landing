@@ -1,0 +1,29 @@
+/** Where the page's buttons go, in one place. */
+
+/** KomoBox lives inside AutoMate, so every sign-up and sign-in goes to AutoMate. */
+export const SIGN_UP_URL = 'https://automate.qbexel.com/sign-up';
+export const SIGN_IN_URL = 'https://automate.qbexel.com/sign-in';
+export const AUTOMATE_URL = 'https://automate.qbexel.com';
+export const QBEXEL_URL = 'https://qbexel.com';
+
+/** KomoBox's privacy, terms and data deletion are covered by AutoMate's pages. */
+export const PRIVACY_URL = 'https://automate.qbexel.com/privacy';
+export const TERMS_URL = 'https://automate.qbexel.com/terms';
+export const DATA_DELETION_URL = 'https://automate.qbexel.com/data-deletion';
+
+export const EMAIL = 'business@qbexel.com';
+export const PHONE_LABEL = '+880 1982-780739';
+export const PHONE_HREF = 'tel:+8801982780739';
+export const WHATSAPP_URL = 'https://wa.me/8801982780739';
+export const OFFICE = 'Nikunjo-2, Dhaka, Bangladesh';
+export const FACEBOOK_URL = 'https://www.facebook.com/qbexel';
+export const LINKEDIN_URL = 'https://www.linkedin.com/company/qbexel/';
+
+/** In-page sections, used by the menu and the footer. */
+export const NAV_LINKS = [
+  { label: 'How it works', href: '#how' },
+  { label: 'Features', href: '#features' },
+  { label: 'Your team', href: '#team' },
+  { label: 'Inside AutoMate', href: '#automate' },
+  { label: 'FAQ', href: '#faq' },
+] as const;
