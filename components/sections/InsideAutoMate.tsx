@@ -20,7 +20,7 @@ const ITEMS: {
     id: 'automate',
     name: 'AutoMate',
     status: 'live',
-    statusLabel: 'Live now',
+    statusLabel: 'Live',
     text: 'KomoBox lives inside AutoMate: one account, one sign-in, and your chats sit right next to your orders, customers and couriers.',
     logo: { src: '/brand/automate-logo-color-on-light.svg', w: 703, h: 152 },
     icon: <img src="/brand/automate-app-icon.svg" alt="" width={64} height={64} className="h-full w-full" />,
@@ -33,6 +33,24 @@ const ITEMS: {
     text: 'The AI salesman that answers customers in Bangla and Banglish, day and night, and hands chats to your team in KomoBox.',
     logo: { src: '/brand/komochat-logo-color-on-light.svg', w: 730, h: 152 },
     icon: <img src="/brand/komochat-app-icon.svg" alt="" width={64} height={64} className="h-full w-full" />,
+  },
+  {
+    id: 'komovoice',
+    name: 'KomoVoice',
+    status: 'live',
+    statusLabel: 'Live',
+    text: 'The AI phone agent. It calls customers in Bangla to confirm cash-on-delivery orders and hands the call to your team when needed.',
+    logo: { src: '/brand/komovoice-logo-color-on-light.svg', w: 825, h: 152 },
+    icon: <img src="/brand/komovoice-app-icon.svg" alt="" width={64} height={64} className="h-full w-full" />,
+  },
+  {
+    id: 'eastrak',
+    name: 'Eastrak',
+    status: 'soon',
+    statusLabel: 'Early access',
+    text: 'Server-side tracking for your ads. It sends your sales to Meta, Google and TikTok from your own server, so ad blockers stop losing them.',
+    logo: { src: '/brand/eastrak-logo-color-on-light.svg', w: 551, h: 152 },
+    icon: <img src="/brand/eastrak-app-icon.svg" alt="" width={64} height={64} className="h-full w-full" />,
   },
   {
     id: 'phone',
@@ -68,14 +86,14 @@ const STATUS: Record<Status, string> = {
   later: 'bg-canvas text-muted',
 };
 
-/** KomoBox in the middle of the shop: channels coming in, AutoMate and KomoChat beside it. */
+/** KomoBox in the middle of the shop: channels coming in, the rest of the Qbexel family beside it. */
 export default function InsideAutoMate() {
   return (
     <section id="automate" aria-labelledby="automate-title" className="mx-auto max-w-[1200px] overflow-x-clip px-4 pt-24 sm:px-6 sm:pt-32">
       <SectionHead
         id="automate-title"
         title="Lives inside AutoMate"
-        text="Chats come in from Facebook and Instagram, orders go out through AutoMate, and KomoChat joins the team soon. One app, one account."
+        text="Chats come in from Facebook and Instagram, orders go out through AutoMate, and KomoChat joins the team soon. KomoVoice makes the calls and Eastrak tracks your ads: one Qbexel family."
       />
 
       <div className="mt-12 grid items-center gap-10 sm:mt-14 lg:grid-cols-[1fr_1fr] lg:gap-14">
@@ -111,7 +129,7 @@ export default function InsideAutoMate() {
   );
 }
 
-/** The K in the middle; AutoMate, KomoChat, the phone app and WhatsApp on the inner ring; channels and couriers outside. */
+/** The K in the middle; AutoMate, KomoChat, KomoVoice, Eastrak, the phone app and WhatsApp on the inner ring; channels and couriers outside. */
 function Orbit() {
   const place = (deg: number, r: string): CSSProperties => ({
     transform: `rotate(${deg}deg) translateX(${r}) rotate(${-deg}deg)`,
@@ -136,7 +154,7 @@ function Orbit() {
       {/* inner ring */}
       <div className="orbit-spin absolute inset-0">
         {ITEMS.map((p, i) => (
-          <div key={p.id} className="absolute left-1/2 top-1/2 h-0 w-0" style={place(i * 90 - 45, '30cqw')}>
+          <div key={p.id} className="absolute left-1/2 top-1/2 h-0 w-0" style={place((i * 360) / ITEMS.length - 45, '30cqw')}>
             <div className="orbit-spin-rev absolute left-[-22px] top-[-22px] h-11 w-11 sm:left-[-28px] sm:top-[-28px] sm:h-14 sm:w-14">
               <span className="block h-full w-full overflow-hidden rounded-[28%] shadow-[var(--shadow-float)]">{p.icon}</span>
               <span className="absolute left-1/2 top-[calc(100%+6px)] -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-ink shadow-[var(--shadow-soft)] sm:text-[11px]">

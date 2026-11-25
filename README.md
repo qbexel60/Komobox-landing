@@ -12,14 +12,16 @@ from Riad's six references (`references/`, kept local and out of git); all code,
   KomoChat uses the same purple, so KomoBox gets its own feel from its K app tile (Night with the purple glow from
   below), the purple horizon behind the hero and in the closing band, and the inbox pictures.
 - Logos: the new lowercase KomoBox logo, favicon set, manifest and link-preview picture from
-  `logos/New-Logos/KomoBox-New-Logo-Lowercase`; the lowercase AutoMate and KomoChat logos and app icons from the same
-  folder for the "Lives inside AutoMate" and "KomoChat answers" parts. The K is also drawn inline
+  `logos/New-Logos/KomoBox-New-Logo-Lowercase`; the lowercase AutoMate, KomoChat, KomoVoice and Eastrak logos and app
+  icons from the same folder for the "Lives inside AutoMate" and "KomoChat answers" parts. The K is also drawn inline
   (`components/ui/KSymbol.tsx`).
 - Copy says only what KomoBox does today (checked against `Platforms/komobox/docs`): Messenger and Instagram chats,
   comments on Facebook and Instagram posts and ads (reply, reply privately, hide), rules for who gets what, away
   status, business hours and away message, labels, saved replies, notes, team stats, roles, delivery history across
   Steadfast, Pathao and RedX from a phone number, one-tap orders in AutoMate and the ✅ reply read by AI (Messenger
-  chats). KomoChat is "launching soon"; the phone app and WhatsApp are "coming" and "later". No prices, invented
+  chats). Status words are the same on all five product pages: AutoMate `Live`, KomoBox `Live in AutoMate`,
+  KomoVoice `Live`, KomoChat `Launching soon`, Eastrak `Early access`; the phone app and WhatsApp are "coming" and
+  "later". Contact email: business@qbexel.com. No prices, invented
   numbers, reviews or customer logos. Names, chats and amounts in the pictures are examples and are labelled so.
 - Buttons: "Create your account" → `https://automate.qbexel.com/sign-up`, "Sign in" → `/sign-in` (`lib/links.ts`).
 

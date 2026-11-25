@@ -58,8 +58,8 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/komobox-logo-color-on-light.svg" alt="KomoBox" width={137} height={30} className="h-7 w-auto" />
             <p className="mt-4 max-w-[320px] text-[15px] leading-relaxed text-body">
-              The team inbox inside AutoMate. Every Messenger and Instagram chat and comment in one place, for online shops
-              in Bangladesh.
+              The team inbox inside AutoMate. Every Messenger and Instagram chat and comment in one place, for online shops.
+              Local languages, Bangla first, starting in Bangladesh.
             </p>
             <div className="mt-4 space-y-1 text-sm text-muted">
               <p>Made by Qbexel</p>
