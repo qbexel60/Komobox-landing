@@ -34,7 +34,7 @@ npm run build      # writes the static site to out/
 npm start          # serves out/ on http://localhost:3080
 ```
 
-`npm run lint` and `npm run typecheck` must stay clean. Set `NEXT_PUBLIC_SITE_URL` to the live address at build time
+`npm run lint` and `npm run typecheck` must stay clean. `NEXT_PUBLIC_SITE_URL` overrides the site address (default: the live https://getkomobox.qbexel.com) at build time
 so link previews get absolute image URLs.
 
 ## Where things are

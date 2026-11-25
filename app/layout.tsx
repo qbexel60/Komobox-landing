@@ -22,16 +22,18 @@ const hind = Hind_Siliguri({
 
 const title = 'KomoBox by Qbexel | Every chat and comment in one team inbox';
 const description =
-  "KomoBox is the team inbox inside AutoMate for online shops in Bangladesh: every Facebook Messenger and Instagram message, and the comments on your posts and ads, in one place. Share chats with your team, see a customer's delivery history and turn a chat into an order in one tap.";
+  "KomoBox is the team inbox inside AutoMate for online shops, starting in Bangladesh: every Facebook Messenger and Instagram message, and the comments on your posts and ads, in one place. Share chats with your team, see a customer's delivery history and turn a chat into an order in one tap.";
 const shareTitle = 'KomoBox: every chat and comment in one team inbox';
 const shareDescription =
   'Messenger, Instagram and the comments on your posts and ads, in one inbox inside AutoMate. Share chats with your team and turn a chat into an order in one tap. Made by Qbexel in Dhaka.';
 
-// Set NEXT_PUBLIC_SITE_URL to the live address at build time, so link previews get absolute image URLs.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+// Link previews need absolute URLs. NEXT_PUBLIC_SITE_URL wins when set; otherwise the live address is used
+// (without this, Vercel falls back to its own *.vercel.app address).
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://getkomobox.qbexel.com';
 
 export const metadata: Metadata = {
-  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: '/' },
   title,
   description,
   applicationName: 'KomoBox',
@@ -47,6 +49,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
+    url: '/',
     siteName: 'KomoBox by Qbexel',
     title: shareTitle,
     description: shareDescription,
