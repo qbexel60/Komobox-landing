@@ -61,3 +61,11 @@ so link previews get absolute image URLs.
 - Every loop rests while its section is off screen (`data-paused`), and stops for visitors who ask for reduced motion;
   they see the finished picture.
 - Phones: the hero shows the chat on its own with the cards gathered below it.
+
+## Links between the five product sites
+
+The five sites (getautomate, getkomobox, komochat, komovoice, eastrak `.qbexel.com`) live in one list in
+`lib/links.ts` (`PRODUCT_SITES`, `THIS_PRODUCT`). The family cards ("Visit KomoBox →", whole card clickable,
+`components/ui/VisitLink.tsx`), the grid button beside the logo (wide screens, `ProductMenu.tsx`), the "Qbexel
+products" part of the phone menu and the footer's Products row (`ProductSites.tsx`) all read it. This page is marked
+"You are here" and never linked. Same tab, plain links. The same list sets the link-preview address.

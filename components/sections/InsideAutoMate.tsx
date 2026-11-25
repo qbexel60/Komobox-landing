@@ -4,6 +4,7 @@ import type { CSSProperties, ReactNode } from 'react';
 import { KTile } from '@/components/ui/Bits';
 import Paused from '@/components/ui/Paused';
 import SectionHead from '@/components/ui/SectionHead';
+import VisitLink from '@/components/ui/VisitLink';
 
 type Status = 'live' | 'soon' | 'later';
 
@@ -101,7 +102,7 @@ export default function InsideAutoMate() {
 
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1">
           {ITEMS.map((p, i) => (
-            <li key={p.id} className="card reveal p-5 sm:p-6" style={{ ['--d' as string]: `${i * 0.06}s` }}>
+            <li key={p.id} className="card reveal group relative p-5 sm:p-6" style={{ ['--d' as string]: `${i * 0.06}s` }}>
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
                 {p.logo ? (
                   <h3>
@@ -121,6 +122,7 @@ export default function InsideAutoMate() {
                 </span>
               </div>
               <p className="mt-2 text-[14.5px] leading-relaxed text-body">{p.text}</p>
+              <VisitLink id={p.id} name={p.name} />
             </li>
           ))}
         </ul>
