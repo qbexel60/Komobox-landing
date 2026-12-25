@@ -55,7 +55,7 @@ const ITEMS: {
   },
   {
     id: 'phone',
-    name: 'KomoBox on your phone',
+    name: 'KomoBox in the phone app',
     status: 'later',
     statusLabel: 'Coming',
     text: "KomoBox already works in your phone's browser. It is coming to the AutoMate phone app too.",

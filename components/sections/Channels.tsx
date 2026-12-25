@@ -17,7 +17,7 @@ export default function Channels() {
     <section aria-labelledby="channels-title" className="relative mx-auto max-w-[1200px] px-4 pt-16 sm:px-6 sm:pt-24">
       <h2 id="channels-title" className="reveal mx-auto max-w-[580px] text-center text-[15px] leading-relaxed text-body">
         <span className="font-semibold text-ink">Everything your customers send, in one place:</span> chats and comments
-        from your Facebook Page and Instagram, with each customer’s delivery record beside them.
+        from your Facebook Page and Instagram, with the customer’s delivery record beside the chat.
       </h2>
 
       <Paused className="marquee reveal relative mt-8 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)]">
