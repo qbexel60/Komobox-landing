@@ -58,7 +58,7 @@ const ITEMS: {
     name: 'KomoBox on your phone',
     status: 'later',
     statusLabel: 'Coming',
-    text: 'KomoBox is coming to the AutoMate phone app, so you can answer customers away from the computer.',
+    text: "KomoBox already works in your phone's browser. It is coming to the AutoMate phone app too.",
     icon: (
       <span className="grid h-full w-full place-items-center rounded-[28%] bg-white ring-1 ring-line">
         <Smartphone className="h-1/2 w-1/2 text-brand" />
@@ -94,7 +94,7 @@ export default function InsideAutoMate() {
       <SectionHead
         id="automate-title"
         title="Lives inside AutoMate"
-        text="Chats come in from Facebook and Instagram, orders go out through AutoMate, and KomoChat joins the team soon. KomoVoice makes the calls and Eastrak tracks your ads: one Qbexel family."
+        text="Chats come in from Facebook and Instagram, orders go out through AutoMate, and KomoChat joins the team soon. KomoVoice for phone calls and Eastrak for ad tracking are in early access: one Qbexel family."
       />
 
       <div className="mt-12 grid items-center gap-10 sm:mt-14 lg:grid-cols-[1fr_1fr] lg:gap-14">

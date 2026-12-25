@@ -36,7 +36,7 @@ const FAQS = [
   },
   {
     q: 'Can I use KomoBox on my phone?',
-    a: 'KomoBox is coming to the AutoMate phone app.',
+    a: "Yes. KomoBox works in your phone's browser today, no computer needed. It is coming to the AutoMate phone app too.",
   },
 ];
 
