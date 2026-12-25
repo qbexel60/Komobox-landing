@@ -23,7 +23,7 @@ const STEPS = [1300, 1800, 1600, 1700, 1900, 1500, 4400];
 const REST = STEPS.length - 1;
 
 const LABEL =
-  'Example: a Messenger chat and a comment on an ad arrive in the KomoBox inbox. The chat is handed to Nusrat by the shop’s rules, she answers with a saved reply, the customer sends her phone number and her delivery history across Steadfast, Pathao and RedX shows up. Nusrat confirms with a ✅ reply and AI makes the order in AutoMate.';
+  'Example: a Messenger chat and a comment on an ad arrive in the KomoBox inbox. The chat is handed to Nusrat by the shop’s rules, she answers with a saved reply, the customer sends her phone number and her delivery history across couriers shows up. Nusrat confirms with a ✅ reply and AI makes the order in AutoMate.';
 
 export default function HeroStage() {
   const ref = useRef<HTMLDivElement>(null);
@@ -492,9 +492,8 @@ function HistoryCard({ compact = false }: { compact?: boolean }) {
       </div>
       {!compact && (
         <div className="mt-2.5 space-y-2">
-          <CourierBar name="Steadfast" done={4} total={4} />
-          <CourierBar name="Pathao" done={3} total={4} />
-          <CourierBar name="RedX" done={2} total={2} />
+          <CourierBar name="Steadfast" done={5} total={5} />
+          <CourierBar name="Pathao" done={4} total={5} />
         </div>
       )}
     </div>

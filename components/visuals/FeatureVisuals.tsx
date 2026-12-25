@@ -156,9 +156,8 @@ export function HistoryVisual() {
             <span className="sweep pointer-events-none absolute inset-y-0 left-0 w-1/2 bg-[linear-gradient(90deg,transparent,rgb(140_132_255/0.22),transparent)]" />
           )}
           <div className="mt-2.5 space-y-2">
-            <CourierBar name="Steadfast" done={4} total={4} on={shown} />
-            <CourierBar name="Pathao" done={3} total={4} on={shown} />
-            <CourierBar name="RedX" done={2} total={2} on={shown} />
+            <CourierBar name="Steadfast" done={5} total={5} on={shown} />
+            <CourierBar name="Pathao" done={4} total={5} on={shown} />
           </div>
         </div>
       </div>

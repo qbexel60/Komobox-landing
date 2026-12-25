@@ -35,7 +35,7 @@ export default function Features() {
           className="md:col-span-2 lg:col-span-2"
           icon={Truck}
           title="See who really takes delivery"
-          text="When a customer sends a phone number, see their delivery record across Steadfast, Pathao and RedX, right in the chat."
+          text="When a customer sends a phone number, see their delivery record across couriers, right in the chat."
           d={0.16}
         >
           <HistoryVisual />

@@ -24,7 +24,7 @@ const FAQS = [
   },
   {
     q: 'How does the delivery history work?',
-    a: "When a customer sends a phone number in the chat, KomoBox shows how that number's parcels went with Steadfast, Pathao and RedX, so you know before you ship.",
+    a: "When a customer sends a phone number in the chat, KomoBox shows how many of their earlier parcels were delivered, so you know before you ship.",
   },
   {
     q: 'How does a chat become an order?',
