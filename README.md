@@ -20,7 +20,7 @@ from Riad's six references (`references/`, kept local and out of git); all code,
   status, business hours and away message, labels, saved replies, notes, team stats, roles, delivery history across
   Steadfast, Pathao and RedX from a phone number, one-tap orders in AutoMate and the ✅ reply read by AI (Messenger
   chats). Status words are the same on all five product pages: AutoMate `Live`, KomoBox `Live in AutoMate`,
-  KomoVoice `Live`, KomoChat `Launching soon`, Eastrak `Early access`; the phone app and WhatsApp are "coming" and
+  KomoVoice `Early access`, KomoChat `Launching soon`, Eastrak `Early access`; the phone app and WhatsApp are "coming" and
   "later". Contact email: business@qbexel.com. No prices, invented
   numbers, reviews or customer logos. Names, chats and amounts in the pictures are examples and are labelled so.
 - Buttons: "Create your account" → `https://automate.qbexel.com/sign-up`, "Sign in" → `/sign-in` (`lib/links.ts`).

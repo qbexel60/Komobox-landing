@@ -38,8 +38,8 @@ const ITEMS: {
   {
     id: 'komovoice',
     name: 'KomoVoice',
-    status: 'live',
-    statusLabel: 'Live',
+    status: 'soon',
+    statusLabel: 'Early access',
     text: 'The AI phone agent. It calls customers in Bangla to confirm cash-on-delivery orders and hands the call to your team when needed.',
     logo: { src: '/brand/komovoice-logo-color-on-light.svg', w: 825, h: 152 },
     icon: <img src="/brand/komovoice-app-icon.svg" alt="" width={64} height={64} className="h-full w-full" />,
